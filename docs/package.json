@@ -6,7 +6,7 @@
   "author": "Straw Hat, LLC",
   "devDependencies": {
     "@babel/cli": "^7.24.8",
-    "@babel/core": "^7.24.9",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.24.8",
     "@babel/preset-typescript": "^7.24.7",
     "@types/fs-extra": "^11.0.4",
